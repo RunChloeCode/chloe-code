@@ -6,6 +6,7 @@ Files in [`../assets/`](../assets):
 |---|---|---|
 | `avatar.png` | 1024×1024 | Wordmark avatar (used as the profile picture) |
 | `banner.png` | 1500×500 | Header banner — the artwork reads `#RunChloeCode` (the account is @RunChloeCode) |
+| `social-preview.png` | 1280×640 | GitHub social-preview card (banner + name + link) |
 | `screenshot-chat.png` | 1910×925 | Chat view |
 | `screenshot-monitor.png` | 1910×807 | Performance monitor — decode speed, context window, prefill, TTFT |
 | `screenshot-health.png` | 1910×925 | Device health — GPU / CPU / memory temperatures and load |
