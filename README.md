@@ -12,6 +12,8 @@ and your model stay on your PC. No signup, nothing leaves the machine.
 > This repository is the project's public record — what Chloe Code is, what has been measured,
 > and how the measurements are made. Updates: [@RunChloeCode on X](https://x.com/RunChloeCode).
 
+**Version:** `v0.1.0` versions this public record (the documentation), not an app release.
+
 **To help fund this project:** [buymeacoffee.com/chloecode](https://buymeacoffee.com/chloecode)
 
 ![Chloe Code — chat view](assets/screenshot-chat.png)
@@ -85,5 +87,6 @@ answer quality — **we publish no model-quality benchmark.**
 
 ## Licence
 
-Text: CC BY 4.0 with attribution. Images: usable unmodified to refer to Chloe Code. No
-software is licensed here. Details: [`LICENSE`](LICENSE).
+Text: CC BY 4.0 with attribution. Images: usable unmodified to refer to Chloe Code. **No
+software licence is granted** — no source code is published in this repository. Details:
+[`LICENSE`](LICENSE).

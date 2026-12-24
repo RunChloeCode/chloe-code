@@ -2,6 +2,8 @@
 
 ## v0.1.0 — 2026-12-24
 
+*Versions the public record (the documentation) — not an app release.*
+
 - Public record opened: `README.md`, `docs/measurement.md`, `docs/faq.md`, `assets/` (banner,
   chat screenshot).
 - Added: `docs/overview.md`, `docs/evidence.md` (claim ledger), `docs/roadmap.md`,
