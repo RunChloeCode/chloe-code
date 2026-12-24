@@ -16,7 +16,7 @@ and how the measurements are made. Updates: [@RunChloeCode on X](https://x.com/R
 
 ### What hardware are the numbers measured on?
 
-One RTX 3090 (24 GB), Windows 11, 64 GB RAM (61.4 usable), driver 621.47 — **Qwen4-35B-A3B at 8-bit**
+One RTX 3090 (24 GB), Windows 11, 64 GB RAM (61.4 usable) — **Qwen4-35B-A3B at 8-bit**
 (a 35B-class MoE, ~3B active parameters), batch 1, one user, no overclocking. Other hardware
 has not been measured.
 
@@ -36,16 +36,15 @@ words.”) is the typical number.
 
 ### What does “prefill ~5,000 tok/s” mean?
 
-A 13,257-token prompt read cold (prefix cache reused 0) at `--prefill 8192`: **5,154 tok/s**.
+A 13,257-token prompt read cold (prefix cache reused 0): **5,154 tok/s**.
 Prefill tok/s = prompt tokens ÷ prefill ms.
 
 ### How do you know the numbers are not cherry-picked?
 
 - Each bar is written **before** the run; the outcome is recorded as WIN / KILL / UNRESOLVED.
-- We publish the levers that **failed** too: batching the four slots was retired on
-  measurement (R = 1.118 < 1.3); tree-draft cycles were killed (−3.8 % to +1.5 %); CUDA-graph
-  capture was already on by default.
-- One machine, one GPU: a ~2 % GPU-clock spread between sessions is visible in the data.
+- We publish the levers that **failed** too: a batching experiment retired on measurement,
+  tree-draft cycles killed, a CUDA-graph idea already on.
+- One machine, one GPU: a ~2 % spread between sessions is visible in the data.
 - Anything not measured is labelled UNMEASURED and is not quoted.
 
 ### Is “92/92 acceptance” an accuracy score?

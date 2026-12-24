@@ -10,11 +10,16 @@ Please report privately — **do not open a public issue for a vulnerability**.
 Please include: what you found, where, how to reproduce it, the impact you think it has, and
 the versions you tested.
 
-## Scope
+## What is reportable here
 
-This repository is **documentation only** — no code, no releases. If you find a problem in the
-documentation (a claim that is not backed by its record, a wrong number), report it the same
-way or open an issue.
+This repository is **documentation only** — no code, no releases, no server. What counts as a
+report against it:
+
+- something exposed in this repository (a secret, a private path, a person’s data);
+- a malicious or wrong link;
+- a claim that misleads (e.g. a number that its record does not support).
+
+Once the app ships, the reporting scope will cover the app and the local server.
 
 ## What to expect
 

@@ -1,10 +1,12 @@
 # Changelog
 
-## 2026-12-24 — public record opened
+## v0.1.0 — 2026-12-24
 
-- Repository created: `README.md`, `docs/measurement.md`, `docs/faq.md`, `assets/` (banner,
+- Public record opened: `README.md`, `docs/measurement.md`, `docs/faq.md`, `assets/` (banner,
   chat screenshot).
 - Added: `docs/overview.md`, `docs/evidence.md` (claim ledger), `docs/roadmap.md`,
-  `docs/press-kit.md`, `SECURITY.md`, `LICENSE`.
+  `docs/press-kit.md`, `SECURITY.md`, `LICENSE`, `CONTRIBUTING.md`.
 - Screenshots: performance monitor and device health (top bar trimmed).
 - GitHub Discussions enabled; issue templates; funding link.
+- Review pass: implementation settings (window sizes, chunk sizes, draft depth, build strings)
+  moved out of the public docs — outcomes and method only.

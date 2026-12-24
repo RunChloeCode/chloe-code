@@ -73,8 +73,8 @@ answer quality — **we publish no model-quality benchmark.**
 
 - Not a “single binary” — the honest claim is **no Python runtime**.
 - Not “no cloud” — **local-only by default**: no signup, the provider switch is off.
-- We publish what did not work as well: a batching experiment retired on measurement
-  (R = 1.118 < 1.3) and a tree-draft idea killed (−3.8 % to +1.5 %).
+- We publish what did not work as well: a batching experiment retired on measurement, and a
+  tree-draft idea killed.
 
 ## Follow
 

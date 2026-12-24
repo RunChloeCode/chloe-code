@@ -29,11 +29,10 @@ is injected locally by the server into the model’s context — it is not sent 
 
 ## What we measured it on
 
-- Windows 11, 64 GB RAM (61.4 GB usable, 4×16 GB DDR5-6000), one RTX 3090 (24 GB), driver 621.47,
-  no overclocking.
+- Windows 11, 64 GB RAM (61.4 GB usable, 4×16 GB DDR5-6000), one RTX 3090 (24 GB), no overclocking.
 - Batch 1 — one request at a time, one user, nothing else running on the GPU.
-- Model: Qwen4-35B-A3B at 8-bit; engine `strata 0.1.89+C1`; `--max-context 16384`;
-  `--prefill 8192`; speculative decoding with a lookup window up to 32 tokens.
+- Model: Qwen4-35B-A3B at 8-bit; engine Strata; 16,384-token context; speculative decoding with
+  a lookup window up to 32 tokens.
 
 ## Status
 
