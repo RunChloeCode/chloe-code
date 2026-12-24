@@ -81,7 +81,7 @@ answer quality — **we publish no model-quality benchmark.**
 ## Follow
 
 - X: <https://x.com/RunChloeCode>
-- Hugging Face: <https://huggingface.co/RunChloeCode>
+- Hugging Face: <https://huggingface.co/RunChloeCode> · Space: <https://huggingface.co/spaces/RunChloeCode/chloe-code>
 - GitHub: <https://github.com/RunChloeCode>
 - Support: <https://buymeacoffee.com/chloecode>
 

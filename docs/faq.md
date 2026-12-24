@@ -80,7 +80,7 @@ repository carries project documentation only; no release date is promised.
 Chloe Code — [@RunChloeCode](https://x.com/RunChloeCode).
 
 - X: <https://x.com/RunChloeCode>
-- Hugging Face: <https://huggingface.co/RunChloeCode>
+- Hugging Face: <https://huggingface.co/RunChloeCode> · Space: <https://huggingface.co/spaces/RunChloeCode/chloe-code>
 - GitHub: <https://github.com/RunChloeCode>
 - Support: <https://buymeacoffee.com/chloecode>
 
