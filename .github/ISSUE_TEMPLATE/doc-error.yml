@@ -1,0 +1,17 @@
+name: Documentation error
+description: A claim, number or link that is wrong or not backed by its record
+labels: ["documentation"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      placeholder: file and line
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true

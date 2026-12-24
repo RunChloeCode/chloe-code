@@ -1,0 +1,17 @@
+Chloe Code public record — licence
+==================================
+
+Copyright (c) 2026 RunChloeCode.
+
+1. Text. The prose in this repository (README.md, docs/*.md, SECURITY.md) is licensed under
+   the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+   https://creativecommons.org/licenses/by/4.0/
+   You may quote and share it with attribution to RunChloeCode and a link to this repository.
+
+2. Images. The files under assets/ remain (c) RunChloeCode. You may use them unmodified to
+   refer to Chloe Code, with a link to this repository or to https://x.com/RunChloeCode.
+   Do not modify them and do not imply endorsement.
+
+3. No software. No source code is released in this repository, and **no licence is granted
+   for any software** (the harness, the UI, the engine). CC BY 4.0 above applies to the prose
+   only.

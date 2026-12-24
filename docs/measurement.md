@@ -10,7 +10,7 @@ before the run; rows that missed their bar are published too.*
 - **Model:** Qwen4-35B-A3B (a 35B-class MoE, ~3B active) at 8-bit, context 16,384.
 - **Engine:** strata 0.1.89+C1, batch size 1 — one request at a time, one user, nothing else
   running on the GPU.
-- **Host:** Windows 11, 64 GB RAM.
+- **Host:** Windows 11, 64 GB RAM (61.4 GB usable, 4×16 GB DDR5-6000).
 
 ## 2. What "decode tok/s" means here
 
@@ -88,3 +88,7 @@ before the run; rows that missed their bar are published too.*
 - **73/73 unit tests.**
 - These are **conformance tests**: the server behaves as the contract says. They say nothing
   about answer quality.
+
+---
+
+*To help fund this project: [buymeacoffee.com/chloecode](https://buymeacoffee.com/chloecode)*

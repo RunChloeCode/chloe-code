@@ -16,7 +16,7 @@ and how the measurements are made. Updates: [@RunChloeCode on X](https://x.com/R
 
 ### What hardware are the numbers measured on?
 
-One RTX 3090 (24 GB), Windows 11, 64 GB RAM, driver 621.47 — **Qwen4-35B-A3B at 8-bit**
+One RTX 3090 (24 GB), Windows 11, 64 GB RAM (61.4 usable), driver 621.47 — **Qwen4-35B-A3B at 8-bit**
 (a 35B-class MoE, ~3B active parameters), batch 1, one user, no overclocking. Other hardware
 has not been measured.
 
@@ -86,3 +86,9 @@ Chloe Code — [@RunChloeCode](https://x.com/RunChloeCode).
 - Support: <https://buymeacoffee.com/chloecode>
 
 Questions: open an issue on this repository, or ask on X.
+
+---
+
+See also: [overview](overview.md) · [measurement](measurement.md) · [evidence](evidence.md) · [roadmap](roadmap.md)
+
+*To help fund this project: [buymeacoffee.com/chloecode](https://buymeacoffee.com/chloecode)*

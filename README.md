@@ -12,11 +12,13 @@ and your model stay on your PC. No signup, nothing leaves the machine.
 > This repository is the project's public record — what Chloe Code is, what has been measured,
 > and how the measurements are made. Updates: [@RunChloeCode on X](https://x.com/RunChloeCode).
 
+**To help fund this project:** [buymeacoffee.com/chloecode](https://buymeacoffee.com/chloecode)
+
 ![Chloe Code — chat view](assets/screenshot-chat.png)
 
 ## What has been measured
 
-One RTX 3090 (24 GB), Windows 11, 64 GB RAM, **Qwen4-35B-A3B at 8-bit** (a 35B-class MoE,
+One RTX 3090 (24 GB), Windows 11, 64 GB RAM (61.4 usable), **Qwen4-35B-A3B at 8-bit** (a 35B-class MoE,
 ~3B active parameters), batch 1:
 
 | Workload | Result | What it is |
@@ -32,7 +34,9 @@ showing what the machine is doing.
 Every number is a median over a stated workload, produced by a protocol written before the
 run. **Definitions, workloads, n, spread and what we do not claim are in
 [`docs/measurement.md`](docs/measurement.md).** Common questions:
-[`docs/faq.md`](docs/faq.md).
+[`docs/faq.md`](docs/faq.md). The rest of the docs: [overview](docs/overview.md) (how the
+pieces fit), [evidence](docs/evidence.md) (the claim ledger), [roadmap](docs/roadmap.md)
+(status and what is next), [press kit](docs/press-kit.md), [security policy](SECURITY.md).
 
 ## How it is built
 
@@ -40,6 +44,20 @@ run. **Definitions, workloads, n, spread and what we do not claim are in
 - The UI: chat and threaded conversations, a live performance monitor, device health
   (GPU/CPU temperatures), settings and about.
 - The model runs in a separate local inference engine process (Strata).
+
+## A look at the UI
+
+![Chloe Code — performance monitor](assets/screenshot-monitor.png)
+
+*Performance monitor — this request at 188.8 tok/s; **PEAK 473.8** is the server's running
+maximum since model load, not this request. Hardware tiles read `n/a` when the
+hardware-monitor service is not running.*
+
+![Chloe Code — device health](assets/screenshot-health.png)
+
+*Device health — live GPU / CPU temperatures and load, pictured idle (GPU 24.5 °C, pump
+3061 rpm, CPU package 46.5 °C). Both screenshots have the top bar trimmed (the model selector
+sits there).*
 
 ## What the test counts mean
 
@@ -63,3 +81,9 @@ answer quality — **we publish no model-quality benchmark.**
 - X: <https://x.com/RunChloeCode>
 - Hugging Face: <https://huggingface.co/RunChloeCode>
 - GitHub: <https://github.com/RunChloeCode>
+- Support: <https://buymeacoffee.com/chloecode>
+
+## Licence
+
+Text: CC BY 4.0 with attribution. Images: usable unmodified to refer to Chloe Code. No
+software is licensed here. Details: [`LICENSE`](LICENSE).
