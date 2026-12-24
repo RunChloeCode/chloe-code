@@ -31,7 +31,8 @@ showing what the machine is doing.
 
 Every number is a median over a stated workload, produced by a protocol written before the
 run. **Definitions, workloads, n, spread and what we do not claim are in
-[`docs/measurement.md`](docs/measurement.md).**
+[`docs/measurement.md`](docs/measurement.md).** Common questions:
+[`docs/faq.md`](docs/faq.md).
 
 ## How it is built
 
