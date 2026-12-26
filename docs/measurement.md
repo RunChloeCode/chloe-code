@@ -1,6 +1,6 @@
 # How Chloe Code numbers are measured
 
-*Last updated 2026-12-24. Every figure quoted in our posts comes from a protocol written
+*Last updated 2026-12-25. Every figure quoted in our posts comes from a protocol written
 before the run; rows that missed their bar are published too.*
 
 ## 1. The rig
@@ -59,7 +59,21 @@ before the run; rows that missed their bar are published too.*
 *The tuned settings behind these numbers (window sizes, chunk sizes, draft depth) are not
 published.*
 
-## 5. What we do not claim
+## 5. Same weights, two engines — the 2026-12-25 post
+
+- **Setup:** the same Qwen4-35B-A3B at 8-bit GGUF file, RTX 3090 24 GB, context 16,384, batch 1 (one
+  stream), one engine at a time. llama.cpp build b12969 reads the same file.
+- **Decode, median of 5 runs each:** **153.5 tok/s** (our engine) vs **29.3 tok/s** (llama.cpp).
+- **Cold prefill:** **4,097 tok/s** vs **1,764 tok/s** (one cold read each; prompts 5,179 and 4,751 tokens
+  — tokenisers differ).
+- **Time to first token:** 1.31 s vs 2.70 s.
+- **VRAM:** **23.9 GB** vs **5.5 GB** — llama.cpp leaves 17.9 GB free; that is the point of the second tier,
+  not a replacement.
+- **Claims from elsewhere, same box:** an 8 GB-card engine's RTX 3090 row says 295 tok/s (their table is
+  scaled from an 8 GB card); built from source and run on our 8-bit model it did **37 tok/s**. A
+  constant-memory KV method measured **0.951×** the speed of full KV — slower. We publish the misses too.
+
+## 6. What we do not claim
 
 - **No model-quality benchmark.** The numbers above are speed and software conformance.
   We publish no MMLU / HumanEval / etc. The model is Qwen4-35B-A3B, a community merge
@@ -68,7 +82,7 @@ published.*
   no Python (verified with a process-tree dump); the engine is a separate process.
 - **No cloud.** Local-only by default: no signup; the provider switch is off.
 
-## 6. Variance and caveats
+## 7. Variance and caveats
 
 - One machine, one GPU. A ~2 % spread between sessions is visible in the data; numbers are
   medians over n = 5–10.
@@ -77,14 +91,14 @@ published.*
   experiment, a CUDA-graph idea that was already on, and tree-draft cycles).
 - Anything not measured is labelled UNMEASURED and is not quoted.
 
-## 7. What the test counts mean
+## 8. What the test counts mean
 
 - **92/92 acceptance checks** — the integration harness run against the server, three spaced
   runs, 0 flaky.
 - **51/51 API routes at parity** — every route compared with the reference server: same JSON
   shapes, status codes and SSE framing. A bounded normaliser (key order, float formatting and an
   allowlist of volatile fields) is the only tolerance; every substitution is counted.
-- **73/73 unit tests.**
+- **74/74 unit tests.**
 - These are **conformance tests**: the server behaves as the contract says. They say nothing
   about answer quality.
 
