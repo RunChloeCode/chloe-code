@@ -36,8 +36,9 @@ is injected locally by the server into the model’s context — it is not sent 
 
 ## Status
 
-Pre-release. The harness and UI are in active development and their source is not published
-yet; this repository is the public record. See [`roadmap.md`](roadmap.md).
+Pre-release. The engine adapter and the Python reference server are published in [`app/`](../app/)
+(MIT, [`LICENSE-CODE`](../LICENSE-CODE)); the shipping app and UI are in active development and not
+published. This repository is also the public record. See [`roadmap.md`](roadmap.md).
 
 ---
 

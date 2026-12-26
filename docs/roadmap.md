@@ -8,7 +8,8 @@
   and Qwen4-35B-A3B at 8-bit on one RTX 3090.
 - What is public today is this repository — the project record: what it is, what has been
   measured, and how the measurements are made.
-- There is **no installer and no source release yet**.
+- There is **no installer yet**; the engine adapter and the Python reference server are published
+  in [`app/`](../app/) (MIT, [`LICENSE-CODE`](../LICENSE-CODE)).
 
 ## Next
 

@@ -10,9 +10,11 @@ stay on your PC. No signup, nothing leaves the machine.
 
 ### Is it available yet?
 
-No. Chloe Code is **pre-release, in active development**: there is no installer and no source
-release yet. This repository is the public record — what Chloe Code is, what has been measured,
-and how the measurements are made. Updates: [@RunChloeCode on X](https://x.com/RunChloeCode).
+No. Chloe Code is **pre-release, in active development**: there is no installer yet. The engine
+adapter and the Python reference server are published in [`app/`](../app/) under the MIT licence
+([`LICENSE-CODE`](../LICENSE-CODE)); this repository is also the public record — what Chloe Code
+is, what has been measured, and how the measurements are made.
+Updates: [@RunChloeCode on X](https://x.com/RunChloeCode).
 
 ### What hardware are the numbers measured on?
 
@@ -66,14 +68,17 @@ separate local inference engine process (Strata).
 
 ### Is it open source?
 
-Not yet. The harness and UI are in active development and have not been released. This
-repository carries project documentation only; no release date is promised.
+Partly. The engine adapter and the Python reference server are MIT in [`app/`](../app/); the
+shipping Rust app and its UI are in active development and not published. Model weights are not
+included. No release date is promised.
 
 ### “No cloud”? “Single binary”?
 
 **Local-only by default**: no signup, and the cloud-provider switch is off. We do not claim
-“single binary” — the honest claim is **no Python runtime**: the Rust server loads no Python
-(verified with a process-tree dump), and the engine runs as a separate process.
+“single binary” — the honest claim for the shipping server is **no Python runtime**: that
+server is Rust and loads no Python (verified with a process-tree dump), and the engine runs as
+a separate process. The Python server in [`app/`](../app/) is the reference server the
+measurements were made with.
 
 ### Who is behind it, and how do I follow it?
 

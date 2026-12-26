@@ -8,9 +8,10 @@ Chloe Code is a local-first AI chat app for students and developers who want to 
 It runs a real inference engine on your own GPU and serves its UI at `127.0.0.1` — your chats
 and your model stay on your PC. No signup, nothing leaves the machine.
 
-> **Status: pre-release, in active development.** There is no installer or source release yet.
-> This repository is the project's public record — what Chloe Code is, what has been measured,
-> and how the measurements are made. Updates: [@RunChloeCode on X](https://x.com/RunChloeCode).
+> **Status: pre-release, in active development.** There is no installer yet. The engine adapter and the
+> Python reference server are published in [`app/`](app/) under the MIT licence ([`LICENSE-CODE`](LICENSE-CODE));
+> this repository is also the project's public record — what Chloe Code is, what has been measured, and
+> how the measurements are made. Updates: [@RunChloeCode on X](https://x.com/RunChloeCode).
 
 **Version:** `v0.1.0` versions this public record (the documentation), not an app release.
 
@@ -42,7 +43,8 @@ pieces fit), [evidence](docs/evidence.md) (the claim ledger), [roadmap](docs/roa
 
 ## How it is built
 
-- A local server (Rust — no Python runtime) serving the web UI on `127.0.0.1:8377`.
+- A local server (Rust in the shipping app — no Python runtime) serving the web UI on `127.0.0.1:8377`.
+  The Python reference server in [`app/`](app/) is what the measurements were made with.
 - The UI: chat and threaded conversations, a live performance monitor, device health
   (GPU/CPU temperatures), settings and about.
 - The model runs in a separate local inference engine process (Strata).
@@ -73,7 +75,8 @@ answer quality — **we publish no model-quality benchmark.**
 
 ## What we do not claim
 
-- Not a “single binary” — the honest claim is **no Python runtime**.
+- Not a “single binary” — the honest claim for the shipping server is **no Python runtime**.
+  The Python reference server in [`app/`](app/) is the one the measurements were made with.
 - Not “no cloud” — **local-only by default**: no signup, the provider switch is off.
 - We publish what did not work as well: a batching experiment retired on measurement, and a
   tree-draft idea killed.
@@ -87,6 +90,6 @@ answer quality — **we publish no model-quality benchmark.**
 
 ## Licence
 
-Text: CC BY 4.0 with attribution. Images: usable unmodified to refer to Chloe Code. **No
-software licence is granted** — no source code is published in this repository. Details:
-[`LICENSE`](LICENSE).
+Text: CC BY 4.0 with attribution. Images: usable unmodified to refer to Chloe Code. The code in
+[`app/`](app/) is MIT ([`LICENSE-CODE`](LICENSE-CODE)); model weights are **not** included and are
+not licensed here. Details: [`LICENSE`](LICENSE).
