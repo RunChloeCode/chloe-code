@@ -1,0 +1,31 @@
+{
+  "engine_default": "C:/path/to/strata/engine/strata.exe",
+  "expert_profile": "C:/path/to/expert-profile.bin",
+  "models": [
+    {
+      "id": "qwen4-35b-a3b-8bit",
+      "name": "Qwen4-35B-A3B at 8-bit (Strata engine)",
+      "note": "Fast path: the Strata engine loads this model directly (backend omitted = strata).",
+      "engine": null,
+      "args": ["--pack", "C:/path/to/packs/qwen4-35b-a3b-8bit-bf16",
+               "--native", "C:/models/qwen4-35b-a3b-8bit/trunk.gguf",
+               "--native-dense-gguf", "C:/models/qwen4-35b-a3b-8bit/trunk.gguf",
+               "--ple-gguf", "C:/models/Qwen4-35B-A3B-8bit.gguf",
+               "--max-context", "16384"],
+      "tokenizer": "C:/path/to/packs/qwen4-35b-a3b-8bit-bf16/tokenizer",
+      "tokenizer_gguf": "C:/models/Qwen4-35B-A3B-8bit.gguf"
+    },
+    {
+      "id": "qwen4-35b-a3b-llamacpp",
+      "name": "Qwen4-35B-A3B at 8-bit (llama.cpp backend)",
+      "note": "Capability fallback: chloe attaches to an already-running llama-server over HTTP (it never spawns it). Endpoint = env CHLOE_LLAMACPP_URL, else 'endpoint'.",
+      "backend": "llamacpp",
+      "endpoint": "http://127.0.0.1:8080",
+      "model_path": "C:/models/Qwen4-35B-A3B-8bit.gguf",
+      "tokenizer": "C:/path/to/packs/qwen4-35b-a3b-8bit-bf16/tokenizer",
+      "tokenizer_gguf": "C:/models/Qwen4-35B-A3B-8bit.gguf",
+      "max_context": 16384,
+      "build": "b12969-74e7f4465"
+    }
+  ]
+}
